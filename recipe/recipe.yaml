@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: ibmcloudant
-  version: "0.11.16"
+  version: "0.11.17"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/ibmcloudant-${{ version }}.tar.gz
-  sha256: 564071854c220ef4b01018b0359a68a2266b92ed42542ee76bce97e6e9ec346b
+  sha256: 5a0f5a3f96a03bbb96d8a71f08991f1f54319b11cc1960fdae7c40da64ca6e2d
 
 build:
   number: 0
@@ -24,7 +24,7 @@ requirements:
     - flit-core >=4.0.2,<5
   run:
     - python >=${{ python_min }}
-    - ibm-cloud-sdk-core ==3.28.2
+    - ibm-cloud-sdk-core ==3.28.3
     - requests >=2.32.4,<3.0.0
 tests:
   - python:
